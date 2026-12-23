@@ -1,0 +1,14 @@
+{
+  "description": "一息自由潜 · 12 米训练池",
+  "projectname": "yixi-freedive",
+  "compileType": "game",
+  "miniprogramRoot": "./",
+  "appid": "wx51d89904a3500c78",
+  "packOptions": {
+    "ignore": [{ "type": "folder", "value": ".weixin-minigame-helper" }]
+  },
+  "setting": {
+    "es6": true,
+    "minified": false
+  }
+}
